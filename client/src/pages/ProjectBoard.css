@@ -1,0 +1,70 @@
+.board-page { padding: 1.5rem; max-width: 100%; min-height: calc(100vh - 64px); display: flex; flex-direction: column; }
+
+.board-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+.board-header-left { display: flex; flex-direction: column; gap: 0.35rem; }
+.board-header-right { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+
+.board-title-row { display: flex; align-items: center; gap: 0.75rem; }
+.project-color-dot { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; }
+.board-desc { font-size: 0.85rem; color: var(--text-muted); }
+
+/* Kanban */
+.kanban-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  flex: 1;
+  align-items: start;
+}
+
+.kanban-column {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+}
+
+.kanban-column.drag-over {
+  border-color: var(--accent);
+  background: var(--accent-light);
+  box-shadow: 0 0 0 2px var(--accent-light);
+}
+
+.column-header {
+  padding: 1rem 1.25rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.column-title { font-size: 0.9rem; font-weight: 700; }
+
+.column-tasks { padding: 0.75rem; display: flex; flex-direction: column; gap: 0.75rem; flex: 1; }
+
+.column-empty {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-md);
+  margin-top: 0.5rem;
+}
+
+.members-section { display: flex; flex-direction: column; gap: 0.5rem; }
+.member-row { display: flex; align-items: center; gap: 0.75rem; padding: 0.5rem; background: var(--bg-hover); border-radius: var(--radius-md); }
+.assignee-chip { cursor: pointer; }
+
+@media (max-width: 900px) {
+  .kanban-board { grid-template-columns: 1fr; }
+}

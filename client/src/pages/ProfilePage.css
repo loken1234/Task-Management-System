@@ -1,0 +1,44 @@
+.profile-page { display: flex; justify-content: center; padding: 3rem 1.5rem; }
+
+.profile-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: var(--shadow-md);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-header h2 { margin-bottom: 0.2rem; }
+.profile-header p { color: var(--text-muted); font-size: 0.875rem; }
+
+.avatar-upload-wrap { position: relative; flex-shrink: 0; }
+.avatar-edit-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 26px;
+  height: 26px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.7rem;
+  border: 2px solid var(--bg-card);
+}
+
+.profile-form { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.profile-actions { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; padding-top: 0.5rem; }
